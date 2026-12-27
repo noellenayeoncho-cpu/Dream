@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #10152e;
+    color: #f4f0ff;
+    font-family: Georgia, serif;
+    min-height: 100vh;
+    padding: 70px 10%;
+}
+
+h1 {
+    font-size: 65px;
+    font-weight: normal;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+    color: #e5dcff;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #a9a8d0;
+    letter-spacing: 2px;
+}
+
+body::before {
+    content: "✦";
+    position: absolute;
+    top: 40px;
+    right: 12%;
+    font-size: 35px;
+    color: #c4b5fd;
+}
+
+body::after {
+    content: "✧";
+    position: absolute;
+    top: 180px;
+    right: 25%;
+    font-size: 25px;
+    color: #a5b4fc;
+}
