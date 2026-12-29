@@ -96,9 +96,9 @@ html {
 }
 
 .star1 {
-    width: 65px;
-    top: 120px;
-    right: 8%;
+    width: 80px;
+    top: 100px;
+    right: 20%;
 }
 
 .cloud1 {
@@ -109,7 +109,7 @@ html {
 
 .star2 {
     width: 45px;
-    top: 380px;
+    top: 450px;
     right: 12%;
 }
 
@@ -337,4 +337,51 @@ html {
     color: #e5dcff;
     margin-bottom: 35px;
     text-align: center;
+}
+.dream-content {
+    max-width: 950px;
+    margin: 60px auto;
+}
+
+.dream-intro {
+    font-size: 21px;
+    line-height: 2;
+    text-align: center;
+    margin-bottom: 85px;
+    letter-spacing: 0.5px;
+}
+
+.dream-theory {
+    margin-bottom: 85px;
+    padding: 0 20px;
+    text-align: left;
+}
+
+.dream-number {
+    display: block;
+    font-size: 55px;
+    color: #c5b6f5;
+    margin-bottom: 15px;
+    letter-spacing: 4px;
+}
+
+.dream-theory h3,
+.dream-conclusion h3 {
+    font-size: 38px;
+    color: #e5dcff;
+    margin-bottom: 25px;
+}
+
+.dream-theory p,
+.dream-conclusion p {
+    font-size: 19px;
+    line-height: 2;
+    letter-spacing: 0.5px;
+}
+
+.dream-conclusion {
+    text-align: center;
+    padding: 45px 20px;
+    margin-top: 60px;
+    border-top: 1px solid #55547d;
 }
